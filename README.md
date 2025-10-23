@@ -88,9 +88,9 @@ This project provides a complete authentication flow using **Firebase + React**:
 
 ---
 
-## 🙌 Thank You
+## 🙌 Thank You  
 
-If you find this project helpful, feel free to ⭐ the repository!
-Suggestions, issues, and contributions are always welcome 🙏
+If you like this project, please ⭐ the repository!  
+Feel free to open issues or pull requests for improvements 🙏
 
 ---
