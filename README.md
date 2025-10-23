@@ -84,7 +84,7 @@ This project provides a complete authentication flow using **Firebase + React**:
 
 🚀 **Try it live on GitHub Pages:**
 
-🌍 [Live Link](https://maher-elmair.github.io/Login-multi-auth/)
+🌍 [View Live Project](https://maher-elmair.github.io/Login-multi-auth/)
 
 ---
 
